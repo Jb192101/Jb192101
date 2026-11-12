@@ -28,6 +28,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-2023.0-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Spring Cache](https://img.shields.io/badge/Spring_Cache-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 
 ### Data & Messaging
 
