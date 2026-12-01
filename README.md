@@ -5,7 +5,6 @@
 ---
 
 <h2 style="display: flex; align-items: center;">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojics/People/Technologist.png" alt="👨‍💻" width="35" />
   About Me
 </h2>
 
@@ -17,7 +16,6 @@
 -  Currently learning: **Kubernetes**, **Kafka Streams**, **Reactive Programming**
 
 <h2 style="display: flex; align-items: center;">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojics/Activities/Rocket.png" alt="🚀" width="35" />
   My Tech Stack
 </h2>
 
@@ -69,7 +67,6 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 <h2 style="display: flex; align-items: center;">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojics/Objects/Laptop.png" alt="💻" width="35" />
   Featured Project
 </h2>
 
@@ -106,7 +103,6 @@
 -  ML inference via **Python service** (SBERT + logistic regression)
 
 <h2 style="display: flex; align-items: center;">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojics/Objects/Inbox%20Tray.png" alt="📥" width="35" />
   Contact Me
 </h2>
 
