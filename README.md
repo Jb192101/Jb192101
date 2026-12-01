@@ -73,6 +73,22 @@
   Featured Project
 </h2>
 
+### Spring IObox Starter — Reliable Messaging Patterns
+
+[![Java](https://img.shields.io/badge/Java-21-orange?style=for-the-badge)](https://github.com/Jb192101/spring-iobox-starter)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://github.com/Jb192101/spring-iobox-starter)
+[![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)](https://github.com/Jb192101/spring-iobox-starter)
+
+> Custom Spring Boot Starter that provides out-of-the-box implementation of **Transactional Outbox**, **Inbox**, and **DLQ (Dead Letter Queue)** patterns.
+> **Goal: Guarantee exactly-once processing and reliable event delivery without 2PC (distributed transactions).**
+
+**Key features:**
+- **Zero-boilerplate integration:** Simple usage via `@EnableOutboxing`, `@EnableInboxing`, `@OutboxEntity`, and `@InboxListener`.
+- **Multi-broker support:** Out-of-the-box support for **Kafka**, **RabbitMQ**, **ActiveMQ**, and **Redis Streams**.
+- **Polyglot persistence:** Works with **JPA (PostgreSQL)**, **MongoDB**, and **Cassandra** (with an optimized two-table design for high performance).
+- **Concurrency & Scaling:** Built-in multi-threading support for schedulers and distributed locking via **ShedLock + ZooKeeper**.
+- **Observability:** Exposes endpoints (`/inbox`, `/outbox`, `/dead-letters`) and Prometheus metrics for monitoring.
+
 ### BookStatistic — AI-Powered Book Genre Analysis
 
 [![Java](https://img.shields.io/badge/Java-21-orange?style=for-the-badge)](https://github.com/Jb192101/BookStatistic-Web)
